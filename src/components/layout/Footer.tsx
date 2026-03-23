@@ -56,6 +56,7 @@ export function Footer() {
             <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary shrink-0" />
+<<<<<<< HEAD
                 <a
                   href="https://www.google.com/maps/place/PRAKRUTHI+DESIGN+SOLUTIONS/@17.4949229,78.3966446,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb91001837a9c9:0x69569cd36979aa6c!8m2!3d17.4949178!4d78.4015155!16s%2Fg%2F11n3_qjwgl?entry=ttu&g_ep=EgoyMDI2MDMxOC4xIKXMDSoASAFQAw%3D%3D"
                   target="_blank"
@@ -64,6 +65,9 @@ export function Footer() {
                 >
                   S7, Padmaj's Raja Enclave, Bhagayanagar Colony, Kukatpally, Hyderabad – 500072
                 </a>
+=======
+                <span>S7, Padmaj's Raja Enclave, Bhagayanagar Colony, Kukatpally, Hyderabad – 500072</span>
+>>>>>>> c23de93c3de54faafffb7c631e145b72b3d38dba
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
