@@ -6,7 +6,7 @@ import { Leaf, Users, Award } from "lucide-react";
 const STATS = [
   { value: "13+", label: "Years of Excellence", icon: Award },
   { value: "20+", label: "Designers & PMs", icon: Users },
-  { value: "500+", label: "Projects Completed", icon: Leaf },
+  { value: "10+", label: "Projects Completed", icon: Leaf },
 ];
 
 export default function About() {
@@ -32,7 +32,7 @@ export default function About() {
                 />
                 {/* Wood-toned badge */}
                 <div className="absolute -bottom-8 -right-8 bg-white p-8 shadow-xl hidden md:block border-l-4 border-primary">
-                  <p className="font-serif text-4xl text-primary mb-2">2012</p>
+                  <p className="font-serif text-4xl text-primary mb-2">2025</p>
                   <p className="text-sm font-medium tracking-wider uppercase text-muted-foreground">Founded in Hyderabad</p>
                 </div>
               </div>
@@ -58,7 +58,7 @@ export default function About() {
 
               <div className="space-y-5 text-muted-foreground leading-relaxed text-base">
                 <p>
-                  Founded in Hyderabad in 2012, Prakruthi Design Solutions was born with a singular belief: that the best interiors feel as natural as the environments that inspire them. We blend contemporary design sensibility with traditional Indian craftsmanship, creating spaces that are warm, meaningful, and timeless.
+                  Founded in Hyderabad in 2025, Prakruthi Design Solutions was born with a singular belief: that the best interiors feel as natural as the environments that inspire them. We blend contemporary design sensibility with traditional Indian craftsmanship, creating spaces that are warm, meaningful, and timeless.
                 </p>
                 <p>
                   Our team of 20+ designers and project managers brings together expertise in architecture, material science, and art curation — delivering spaces that transcend trends and serve you for decades.
